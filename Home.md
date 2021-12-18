@@ -6,7 +6,7 @@ On the Vite blockchain, users do not purchase the gas required for a transaction
 ## Locking for quota
 On the Vite blockchain, the user can lock VITE to obtain a certain amount of quota. The minimum locking amount is 134 VITE, and there is no maximum; meanwhile, Vite also supports locking for others. In this case, user A can lock a number of VITE coins and assign another user B as the quota beneficiary. The VITE coins will be sent to the built-in smart contract other than the another user, and only the user who submitted the lock is able to withdraw.
 
-The same applies to smart contracts, they need quota to run on the Vite blockchain. If you encountered the message `Contract quota is recharging...` you can help by navigating to [https://x.vite.net/walletQuota](https://x.vite.net/walletQuota) and by following the steps below:
+The same applies to smart contracts, they need quota to run on the Vite blockchain. If you encountered the message `Contract quota is recharging...` you can help by navigating to [https://x.vite.net](https://x.vite.net/walletQuota) and by following the steps below:
 
 1. Enter the VitePunks smart contract address `1234`
 2. Enter the VITE amount you would like to lock (e.g. 5000)
