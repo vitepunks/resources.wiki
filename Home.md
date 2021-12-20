@@ -8,7 +8,7 @@ On the Vite blockchain, the user can lock VITE to obtain a certain amount of quo
 
 The same applies to smart contracts, they need quota to run on the Vite blockchain. If you encountered the message `Contract quota is recharging...` you can help by navigating to [https://x.vite.net](https://x.vite.net/walletQuota) and by following the steps below:
 
-1. Enter the VitePunks smart contract address `1234`
+1. Enter the VitePunks smart contract address `vite_fd06f4ef9a32fcabcdcae1857c1cab18b496ef1eafd1b4edc1`
 2. Enter the VITE amount you would like to lock (e.g. 5000)
 3. Hit the `Submit To Lock` button
 4. Confirm the transaction with Vite Wallet App on your smartphone
