@@ -1,4 +1,4 @@
-Welcome to the VitePunks wiki!
+Welcome to the wiki of VitePunks - the very first NFT collection on the [Vite](https://vite.org/) chain!
 
 ## What is Quota?
 On the Vite blockchain, users do not purchase the gas required for a transaction by paying a fee, but acquire the computing resource through a quota-based model. Required quota for sending a transaction = the basic quota (request) + quota (the attached text data), quota required to accept a transaction = the basic quota (response). This quota-based resource configuration protocol allows users to obtain higher resource quotas in two ways: Locking VITE to obtain quota and running PoW.
