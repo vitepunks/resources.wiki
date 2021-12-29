@@ -1,4 +1,4 @@
-## Connect wallet (smartphone edition)
+## Smartphone edition
 Connecting the wallet on your smartphone can be tricky because you can't scan the QR code currently displayed on your screen. But don't worry there is a simple solution to it.
 
 1. Open [vitepunks.com](https://vitepunks.com) in the browser of your smartphone and hit the `Connect Wallet` button on top right
