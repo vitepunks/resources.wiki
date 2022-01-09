@@ -8,17 +8,17 @@ On the account page you can see all your unique VitePunks which you have success
 
 ![View account](https://github.com/vitepunks/resources/raw/master/images/gifting/account.png)
 
-Just click on the VitePunk you would like to gift and you will be navigated to the dedicated page below. If you are the owner of this punk, the button "Offer" should be displayed. This button allows you to list your punk for sale or in our case to gift it to someone else.
+Just click on the VitePunk you would like to gift and you will be navigated to the dedicated page below. If you are the owner of this punk, the button "Gift" should be displayed. This button enables you to gift your punk to someone else.
 
-![View account](https://github.com/vitepunks/resources/raw/master/images/gifting/offer.png)
+![View account](https://github.com/vitepunks/resources/raw/master/images/gifting/gift.png)
 
-Make sure you enter "0" as amount and the correct address. By specifying an address only this person will be eligible to claim the gift for 0 $VITE.
+By specifying an address only this person will be eligible to claim the gift for 0 $VITE.
 
-![View account](https://github.com/vitepunks/resources/raw/master/images/gifting/offer_1.png)
+![View account](https://github.com/vitepunks/resources/raw/master/images/gifting/gift_1.png)
 
 After confirmation please make sure the correct address is displayed as illustrated in the image below.
 
-![View account](https://github.com/vitepunks/resources/raw/master/images/gifting/offer_2.png)
+![View account](https://github.com/vitepunks/resources/raw/master/images/gifting/gift_2.png)
 
 Now you can send the link of your punk (e.g. https://www.vitepunks.com/#/punk/8936) to your chosen one and he/she will be able to claim the gift.
 
